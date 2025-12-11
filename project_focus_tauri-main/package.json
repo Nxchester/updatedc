@@ -1,0 +1,39 @@
+{
+  "name": "foqus-app",
+  "version": "1.0.0",
+  "description": "Aplicación de productividad para personas con TDAH",
+  "type": "module",
+  "main": "src/index.html",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "tauri": "tauri",
+    "tauri:dev": "tauri dev",
+    "tauri:build": "tauri build"
+  },
+  "keywords": [
+    "tauri",
+    "productivity",
+    "adhd",
+    "focus"
+  ],
+  "author": "Foqus Team",
+  "license": "MIT",
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.9.6",
+    "vite": "^5.0.0"
+  },
+  "dependencies": {
+    "@fullcalendar/core": "^6.1.19",
+    "@fullcalendar/daygrid": "^6.1.19",
+    "@fullcalendar/interaction": "^6.1.19",
+    "@fullcalendar/list": "^6.1.19",
+    "@fullcalendar/timegrid": "^6.1.19",
+    "@fullcalendar/vue3": "^6.1.19",
+    "@tauri-apps/api": "^2.9.1",
+    "@tauri-apps/plugin-notification": "^2.3.3",
+    "@vitejs/plugin-vue": "^5.2.0",
+    "vue": "^3.5.25",
+    "vue-router": "^4.6.3"
+  }
+}

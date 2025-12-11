@@ -1,0 +1,38 @@
+[
+  {
+    "id": "1765386615730",
+    "title": "Entrega Examen de taller",
+    "start": "2025-12-12T11:00:00.000Z",
+    "end": "2025-12-12T11:30:00.000Z",
+    "activity_type": "work",
+    "description": null,
+    "completed": false
+  },
+  {
+    "id": "1765390606584",
+    "title": "Prueba",
+    "start": "2025-12-10T18:00:00.000Z",
+    "end": "2025-12-10T18:30:00.000Z",
+    "activity_type": "work",
+    "description": null,
+    "completed": false
+  },
+  {
+    "id": "1765392324159",
+    "title": "Investigacion",
+    "start": "2025-12-10T13:00:00.000Z",
+    "end": "2025-12-10T13:30:00.000Z",
+    "activity_type": "work",
+    "description": "Investigar para taller",
+    "completed": false
+  },
+  {
+    "id": "1765398870548",
+    "title": "Test schedule",
+    "start": "2025-12-10T13:30:00.000Z",
+    "end": "2025-12-10T14:00:00.000Z",
+    "activity_type": "work",
+    "description": null,
+    "completed": false
+  }
+]

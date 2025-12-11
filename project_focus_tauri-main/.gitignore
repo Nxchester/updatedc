@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+venv/
+
+# Build outputs
+dist/
+target/
+build/
+
+# Python
+*.pyc
+*.pyo
+__pycache__/
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Tauri
+src-tauri/gen/
+
+# Databases and logs
+*.db
+*.log
+
+# Environment
+.env
+
+# IDEs
+.vscode/
+.idea/
+*.code-workspace
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+
+# Build artifacts (PyInstaller)
+*.spec.bak
+
+# Temporary
+*.tmp
+*.temp
